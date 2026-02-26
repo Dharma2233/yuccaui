@@ -1,0 +1,84 @@
+.nav-links {
+
+  list-style: none;
+  text-align: right;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #000;
+}
+.container{
+    background-color: rgba(255, 253, 253, 0.357);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    width: 200px;
+    height: auto;
+    margin: 20px;
+}
+
+.card {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #f7eef300;
+  position: relative; /* Essential for absolute positioning of children */
+  overflow: hidden;
+  padding: 20px;
+  cursor: pointer;
+  background-color: rgba(202, 131, 131, 0.274);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title, .paragraph {
+  transition: all 1s ease-in-out; /* Smooth transition */
+  margin: 0;
+  position: absolute; /* Stack elements */
+}
+
+/* Initially hide the paragraph */
+.paragraph {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(30px); /* Optional: slight slide-up effect */
+}
+
+/* On Hover: Hide title, Show paragraph */
+.card:hover .title {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px); /* Optional: slight slide-up effect */
+}
+
+.card:hover .paragraph {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0); /* Move to original position */
+}
+
+
+.card {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #f7eef300;
+  position: relative; /* Essential for absolute positioning of children */
+  overflow: hidden;
+  padding: 20px;
+  cursor: pointer;
+  background-color: rgba(202, 131, 131, 0.274);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
